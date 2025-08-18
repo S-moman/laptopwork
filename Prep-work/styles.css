@@ -1,0 +1,25 @@
+body {
+    background-color: yellow;
+    
+}
+.heading {
+    color: blue;
+    padding: 10px;
+    height: 100px;
+    width: 100px;
+    border: 20px;
+    margin: 100px;
+}
+h2 {
+    color: blue;
+
+}
+.ingredients-section {
+    color: purple;
+}
+#description {
+    color: black;
+}
+body {
+  border: 1px solid red;
+}
